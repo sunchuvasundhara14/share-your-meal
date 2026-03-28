@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="share-meal-logo">
+  <circle cx="50" cy="50" r="45" fill="#f97316" stroke="none" />
+  <path d="M30 65 Q50 85 70 65 T90 45" stroke="white" stroke-width="5" fill="none" />
+  <path d="M50 20 L50 50 M35 35 L65 35" stroke="white" stroke-width="5" />
+  <circle cx="50" cy="50" r="35" stroke="white" stroke-width="3" fill="none" />
+</svg>

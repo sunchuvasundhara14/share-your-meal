@@ -1,0 +1,131 @@
+@import "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@600;700;800&display=swap";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 150 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 10% 15%;
+
+    --primary: 142 40% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 80% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 20% 94%;
+    --muted-foreground: 150 5% 45%;
+
+    --accent: 30 80% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 89%;
+    --input: 40 15% 89%;
+    --ring: 142 40% 42%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 142 30% 97%;
+    --sidebar-foreground: 150 10% 25%;
+    --sidebar-primary: 142 40% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 20% 93%;
+    --sidebar-accent-foreground: 150 10% 25%;
+    --sidebar-border: 142 15% 90%;
+    --sidebar-ring: 142 40% 42%;
+
+    /* Custom tokens */
+    --success: 142 50% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --veg: 142 60% 40%;
+    --nonveg: 0 70% 50%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --shadow-card: 0 2px 12px -2px hsl(150 10% 15% / 0.06);
+    --shadow-card-hover: 0 8px 24px -4px hsl(150 10% 15% / 0.1);
+    --shadow-hero: 0 20px 60px -15px hsl(142 40% 42% / 0.2);
+  }
+
+  .dark {
+    --background: 150 10% 8%;
+    --foreground: 40 20% 95%;
+    --card: 150 10% 12%;
+    --card-foreground: 40 20% 95%;
+    --popover: 150 10% 12%;
+    --popover-foreground: 40 20% 95%;
+    --primary: 142 45% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 70% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 150 10% 18%;
+    --muted-foreground: 40 10% 60%;
+    --accent: 30 70% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 10% 20%;
+    --input: 150 10% 20%;
+    --ring: 142 45% 50%;
+    --sidebar-background: 150 10% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 142 45% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 10% 15%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 150 10% 18%;
+    --sidebar-ring: 142 45% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+  }
+
+  .bg-gradient-hero {
+    background: linear-gradient(135deg, hsl(142 40% 42% / 0.08), hsl(30 80% 55% / 0.06));
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .shadow-hero {
+    box-shadow: var(--shadow-hero);
+  }
+}
